@@ -38,7 +38,7 @@ export default function Page() {
 
       {page === "contact" && (
         <div className="p-6 text-center">
-          <p></p>
+          <p>af172256@gmail.com</p>
         </div>
       )}
 
